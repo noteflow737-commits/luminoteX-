@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Choose your class — LuminoteX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+<script>document.documentElement.setAttribute("data-theme", localStorage.getItem("luminotex_theme") || "light");</script>
+</head>
+<body class="app-body">
+
+  <header class="app-topbar" id="app-topbar"></header>
+
+  <main class="app-main">
+    <section class="page-head">
+      <p class="eyebrow">Step 1 of 2</p>
+      <h1>Choose your class</h1>
+      <p class="page-head__sub">Pick your class, then your section, to reach your subjects.</p>
+    </section>
+
+    <div class="class-grid" id="class-grid"></div>
+
+    <section id="section-step" hidden>
+      <button class="back-link" id="section-back">&larr; Back to classes</button>
+      <p class="eyebrow">Step 2 of 2 · <span id="step-class-label"></span></p>
+      <h2 class="section-step__title">Choose your section</h2>
+      <div class="section-grid" id="section-grid"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

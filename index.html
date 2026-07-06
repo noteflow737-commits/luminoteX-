@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LuminoteX — Sign in</title>
+<meta name="description" content="LuminoteX: chapter-wise study notes for your class, all in one secure place." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><rect width=%2224%22 height=%2224%22 rx=%226%22 fill=%22%232F6FED%22/><path d=%22M6 6h9l3 3v9H6z%22 fill=%22white%22/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+<script>document.documentElement.setAttribute("data-theme", localStorage.getItem("luminotex_theme") || "light");</script>
+</head>
+<body class="auth-body">
+
+  <div class="auth-scene">
+    <div class="auth-scene__panel">
+      <div class="brand-mark">
+        <span class="brand-mark__glyph" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34"><rect width="40" height="40" rx="10" fill="var(--signal-blue)"/><path d="M11 10h14l5 5v15H11z" fill="var(--paper)"/><path d="M25 10v5h5" fill="none" stroke="var(--signal-blue)" stroke-width="1.6"/></svg>
+        </span>
+        <span class="brand-mark__text">LuminoteX</span>
+      </div>
+      <h1>Every chapter, exactly where your teacher left it.</h1>
+      <p class="auth-scene__copy">Sign in with the name and access code your teacher gave you to reach your class notes — organised chapter by chapter, subject by subject.</p>
+      <ul class="auth-scene__points">
+        <li><span>01</span>Notes stay tied to the device you first sign in on.</li>
+        <li><span>02</span>Every chapter opens in a protected, distraction-free reader.</li>
+        <li><span>03</span>Search any subject, chapter or teacher in seconds.</li>
+      </ul>
+    </div>
+
+    <div class="auth-card-wrap">
+      <form id="login-form" class="auth-card" novalidate>
+        <p class="index-card-tab">Student Access Card</p>
+        <h2>Sign in to LuminoteX</h2>
+        <p class="auth-card__hint">Use the details your teacher gave you.</p>
+
+        <p class="demo-badge" id="demo-badge" hidden>
+          Demo mode — try <strong>Aarav Sharma</strong> / <strong>AARAV123</strong>
+        </p>
+
+        <div class="field">
+          <label for="username">Student Name</label>
+          <input id="username" name="username" type="text" placeholder="e.g. Aarav Sharma" autocomplete="name" required />
+        </div>
+
+        <div class="field">
+          <label for="access-code">Access Code</label>
+          <input id="access-code" name="accessCode" type="password" placeholder="Enter your access code" autocomplete="off" required />
+        </div>
+
+        <p id="login-error" class="form-error" role="alert" hidden></p>
+
+        <button type="submit" id="login-submit" class="btn btn--primary btn--block">Log in</button>
+
+        <p class="auth-card__footer">Forgot your access code? Ask your class teacher to reset it from the admin panel.</p>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

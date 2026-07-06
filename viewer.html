@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Notes viewer — LuminoteX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+<script>document.documentElement.setAttribute("data-theme", localStorage.getItem("luminotex_theme") || "light");</script>
+</head>
+<body class="app-body no-select">
+
+  <header class="app-topbar" id="app-topbar"></header>
+
+  <main class="app-main app-main--viewer">
+    <section class="viewer-head">
+      <h1 id="viewer-title">Opening chapter…</h1>
+      <p id="viewer-meta"></p>
+    </section>
+
+    <div class="viewer-shell" id="viewer-shell">
+      <div class="viewer-shell__watermark" aria-hidden="true">LuminoteX</div>
+      <iframe id="pdf-frame" title="Chapter notes" loading="lazy"></iframe>
+      <div class="viewer-shell__guard" aria-hidden="true"></div>
+    </div>
+    <p class="viewer-note">This chapter is for your personal study only. Downloading, printing and copying are disabled.</p>
+  </main>
+
+  <script type="module" src="js/viewer.js"></script>
+</body>
+</html>
